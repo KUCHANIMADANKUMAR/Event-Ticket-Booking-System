@@ -1,0 +1,6 @@
+{
+  "name": "Event Ticket Booking System",
+  "description": "Full-stack Event Ticket Booking System built with React, Node.js, Express, PostgreSQL, and Test-Driven Development.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
